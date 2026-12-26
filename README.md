@@ -1,6 +1,9 @@
 # Kak Ana Bakery: static website on AWS
 Practice project with a made-up business.
 
+<img width="1920" height="720" alt="image" src="https://github.com/user-attachments/assets/ebe99333-e798-4827-924b-1c90d39f05e8" />
+
+
 ## Problem
 A small bakery needs a cheap menu page with HTTPS and no server to manage.
 
